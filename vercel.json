@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/sb/:path*", "destination": "https://cakfbacurrzhkmvziqno.supabase.co/:path*" },
+    { "source": "/lib/supabase.js", "destination": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.50.0/dist/umd/supabase.min.js" }
+  ]
+}

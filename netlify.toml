@@ -1,0 +1,15 @@
+[build]
+  publish = "."
+
+# يمرّر طلبات /sb إلى Supabase (التطبيق يستخدم هذا المسار تلقائياً على الإنترنت)
+[[redirects]]
+  from = "/sb/*"
+  to = "https://cakfbacurrzhkmvziqno.supabase.co/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/lib/supabase.js"
+  to = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.50.0/dist/umd/supabase.min.js"
+  status = 200
+  force = true
